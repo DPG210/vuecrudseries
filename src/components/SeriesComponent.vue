@@ -24,7 +24,7 @@
             </tbody>
         </table>
         <router-link :to="'/personajes/'+serie.idSerie" class="btn btn-info">Personajes</router-link>
-        <router-link to="'/" class="btn btn-info">Home</router-link>
+        <router-link to="/" class="btn btn-info">Home</router-link>
     </div>
 </template>
 

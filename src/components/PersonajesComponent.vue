@@ -17,6 +17,8 @@
                 </tr>
             </tbody>
         </table>
+        <router-link :to="'/serie/'+id" class="btn btn-info">Serie</router-link>
+        <router-link to="/" class="btn btn-info">Home</router-link>
     </div>
 </template>
 
